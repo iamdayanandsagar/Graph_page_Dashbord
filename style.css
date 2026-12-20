@@ -1,0 +1,637 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    /* border: 2px solid yellow; */
+    height: 100%;
+    width: 100%;
+    font-family: Roboto;
+}
+
+header{
+    /* padding: 0 50px 0 50px; */
+    /* border: 2px solid red; */
+    height: 100px;
+    width: 100%;
+    display: grid;
+    grid-template-columns: 20% 60% 20%;
+    /* grid-template-rows: 1; */
+    background-color: #0a0e27;
+    position: fixed;
+    z-index: 9;
+   
+}
+
+/* header > .box{
+    /* border: 2px solid green; */
+
+
+header > .left{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+header > .left > .logo{
+    /* border: 2px solid ; */
+    height: 40px;
+    width: 40px;
+    margin-right: 10px;
+    color: aqua;
+    font-weight: 800;
+    /* padding: 70px; */
+    /* background-image: linear-gradient( 145deg,rgb(0, 237, 221),rgb(0, 211, 249)); */
+}
+
+header > .left > h2{
+    color: aqua;
+    font-size: 32px;
+    font-weight: 700;
+}
+
+header > .mid{
+    padding: 0 0 0 300px;
+    display: flex;
+    /* flex-direction: column; */
+    justify-content: space-evenly;
+    align-items: center;
+
+}
+
+header > .mid >  a{
+    border-bottom: none;
+    text-decoration: none;
+    color: white;
+    font-size: 18px;
+    font-weight: 400;
+    padding-bottom: 10px;
+
+}
+
+header > .mid > a:hover{
+    border-bottom: 2px solid aqua;
+}
+
+header > .right{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+header > .right > .search-icon{
+    height: 30px;
+    width: 30px;
+    /* border: 2px solid; */
+    color: white;
+}
+
+header > .right > .search-icon:hover{
+    color: #00EDDD;
+}
+
+
+/* 
+====================================================================================================
+*/
+
+.hero{
+    background-image: url(./Untitled\ Design.png);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 730px;
+    width: 100%;
+    position: relative;
+    top: 100px;
+     /* border-bottom: 1px solid rgb(202, 202, 202); */
+}
+
+.hero > div{
+    position: relative;
+    height: 500px;
+    width: 430px;
+    /* border: 2px solid red; */
+    top: 100px;
+    left: 250px;
+}
+
+.hero > div > h1{
+    font-size: 64px;
+    color: aqua;
+    font-weight: 700;
+    margin-bottom: 50px;
+}
+.hero > div >  p{
+    font-size: 16px;
+    font-weight: 400;
+    color: white;
+    line-height: 2;
+    word-spacing: 2;
+    margin-bottom: 50px;
+
+}
+
+.hero > div > a{
+    /* border: 2px solid olive; */
+    padding: 15px 30px 15px 30px;
+    text-decoration: none;
+    background-color: rgb(255, 116, 100);
+    color: white;
+    font-size: 22px;
+    font-weight: 600;
+    border-radius: 30px;
+    box-shadow: 0px 0px 15px 5px rgb(71, 44, 65);
+}
+
+.hero > div > a:hover{
+    padding: 17px 32px 17px 32px;
+}
+
+
+
+
+/* ================================================================================== */
+
+.second-sec{
+    background-color: rgb(19, 24, 53);
+    height: 950px;
+    padding:  0 50px 0 50px;
+    /* margin-top: 100px; */
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.second-sec > h2{
+    /* border: 2px solid red; */
+    font-size: 42px;
+    display: block;
+    margin-top: 100px;
+    color: white;
+}
+
+
+.second-sec > .dashbord-box{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    grid-template-rows: repeat(6, 250px);
+    gap: 30px;
+    column-gap: 35px;
+    row-gap: 80px;
+    /* width: 90%; */
+    /* border: 2px solid; */
+    height: 640px;
+
+}
+.second-sec > .dashbord-box > .box{
+    height: 300px;
+    width: 300px;
+    border: 2px solid rgb(11, 16, 40);
+    border-radius: 10px;
+}
+
+.second-sec > .dashbord-box > .box > .box-in > p{
+    /* border: 2px solid white;   */
+    font-size: 16px; 
+    font-weight: 400;
+    margin-left: 15px;
+    color: rgb(160, 160, 160);
+}
+
+.second-sec > .dashbord-box > .box{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    padding: 20px;
+    background-color: rgb(11, 16, 40);
+    border: 2px solid rgb(47, 51, 71);
+    text-align: justify;
+}
+
+.second-sec > .dashbord-box > .box:hover{
+    border: 1px solid aqua;
+    /* box-shadow: 0 0 30px 5px;
+    height: 301px;
+    width: 301px; */
+}
+
+.second-sec > .dashbord-box > .box > .box-in{
+    display: flex;
+    flex-direction: row;
+    /* border: 2px solid green; */
+    align-items: center;
+    color: white;
+}
+.second-sec > .dashbord-box > .box > .box-in > span> svg{
+    /* border: 2px soid red; */
+    background-color: #00EDDD;
+    display: inline-block;
+    height: 50px;
+    color: white;
+    border-radius: 10px;
+}
+
+
+.second-sec > .dashbord-box > .box > h2{
+    /* border: 2px solid white; */
+    font-size: 32px;
+    color: rgb(0, 255, 255);
+}
+
+.second-sec > .dashbord-box > .box > p{
+    color: rgb(160, 160, 160);
+    font-size: 16px;
+}
+
+/* ======================================================================================================================= */
+
+.third{
+    background-color:  rgb(19, 24, 53);
+    height: 1150px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.third > h1{
+    font-size: 42px;
+    font-weight: 700;
+    color: white;
+    margin-bottom: 30px;
+}
+
+.third > .first-div{
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 20px;
+    height: 100px;
+    width: 85%;
+    /* border: 2px solid green; */
+    
+}
+
+.third > .first-div > .box{
+    border: 2px solid rgb(47, 51, 71);
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+    background-color: rgb(11, 16, 40);
+    /* padding: 50px; */
+}
+
+.third > .first-div > .box:hover{
+    border: 1px solid  rgb(0, 255, 255);
+}
+
+
+.third > .first-div > .box > h2{
+    font-size: 30px;
+    color: rgb(0, 255, 255);
+}
+
+.third > .first-div > .box > p{
+    color: rgb(160, 160, 160);
+    font-size: 16px;
+}
+
+.third > .big-box{
+    /* border: 2px solid yellow; */
+    display: grid;
+    gap: 20px;
+    grid-template-columns: repeat(2,1fr);
+    grid-template-rows: repeat(2,350px);
+    width: 85%;
+    margin-top: 50px;
+   
+}
+
+.third > .big-box > .box{
+    border: 2px solid  rgb(47, 51, 71);
+    padding: 20px;
+    background-color: rgb(11, 16, 40);
+    border-radius: 10px;
+    /* display: flex; */
+    /* flex-direction: column; */
+}
+.third > .big-box > .box:hover{
+    border: 1px solid  rgb(0, 255, 255);
+}
+
+.third > .big-box > .box > div{
+    height: 60px;
+    /* border: 2px solid white; */
+    display: flex;
+    justify-content: space-between;
+    /* align-items: center; */
+}
+
+.left-panel {
+    display: flex;
+    /* justify-content: space-between; */
+    align-items: center;
+    /* border: 2px solid red; */
+    width: 220px;
+    
+}
+
+.left-panel > p{
+    color: white;
+    font-size: 18px;
+    margin-left: 15px;
+}
+.left-panel > span > svg{
+    /* font-size: 20px; */
+    height: 40px;
+    color:  rgb(47, 51, 71);
+}
+
+
+.right-panel {
+    display: flex;
+    justify-content: end;
+    align-items: center;
+    align-items: center;
+    /* border: 2px solid red; */
+    width: 320px;  
+}
+
+.right-panel > a{
+    text-decoration: none;
+    border: 1px solid rgb(47, 51, 71);
+    padding: 10px;
+    margin-left: 15px;
+    color: white;
+    font-size: 16px;
+    border-radius: 10px;
+}
+
+.right-panel > a:hover{
+    border: 1px solid  rgb(0, 255, 255);
+    color: #00EDDD;
+    background-color: #00eddd70;
+}
+
+.third > .big-box > .box > img{
+    height: 250px;
+    width: 100%;
+
+}
+
+
+
+/* ============================================================================ */
+
+
+.fourth-sec{
+    background-image: linear-gradient(120deg,rgb(54, 8, 75)20% ,rgb(31, 35, 92),rgb(44, 34, 106));
+    height: 900px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.fourth-sec > h1{
+    /* border: 2px solid red; */
+    color: aliceblue;
+    margin-bottom: 50px;
+    font-size: 42px;
+    font-weight: 700;
+}
+
+.fourth-sec > div{
+    /* border: 2px solid white; */
+    width: 85%;
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    grid-template-rows: repeat(2, 250px);
+    gap: 20px;
+    /* height: 100%; */
+}
+
+.fourth-sec > div > .box{
+    border: 2px solid rgb(47, 51, 71);
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+    text-align:center;
+    padding: 20px;
+}
+
+.fourth-sec > div > .box:hover{
+    border: 2px solid hsl(176, 100%, 46%);
+}
+
+.fourth-sec > div > .box > .img{
+    /* border: 2px solid green; */
+    /* height: 60px; */
+    padding: 10px;
+    display: flex;
+    align-items: center;
+    background-color: hsl(176, 100%, 46%);
+    border-radius: 8px;
+}
+.fourth-sec > div > .box > .img > svg{
+    /* border: 2px solid green; */
+    height: 40px;
+    color: white;
+}
+
+.fourth-sec > div > .box > span{
+    color: white;
+    font-size: 18px;
+    font-weight: 400;
+}
+
+
+.fourth-sec > div > .box > h2{
+    color: #00EDDD;
+    font-size: 32px;
+    font-weight: 700;
+}
+
+.fourth-sec > div > .box > p{
+    color: #00EDDD;
+    font-size: 16px;
+    /* font-weight: 400; */
+    color: rgb(160, 160, 160);
+}
+ 
+/* =========================================================================== */
+
+
+.last-sec{
+    height: 1000px;
+    background-color: rgb(19, 24, 53);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-bottom: 1px solid rgb(160, 160, 160);
+}
+
+.last-sec > h1{
+    /* border: 2px solid white; */
+    color: white;
+    font-size: 42px;
+    margin-bottom: 50px;
+}
+
+.last-sec > .connect{
+    /* border: 2px solid red; */
+    width: 85%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 700px;
+}
+
+form{
+    border: 2px solid rgb(47, 51, 71);
+    height: 700px;
+    padding: 50px;
+    background-color: rgb(11, 16, 40);
+    border-radius: 10px;
+}
+
+form > h2{
+    font-size: 28px;
+    color: white;
+    margin-bottom: 50px;
+}
+
+form > label{
+    font-size: 16px;
+    color: rgb(160, 160, 160);
+}
+form > input{
+    margin-bottom: 20px;
+    width: 500px;
+    height: 60px;
+    padding-left: 20px;
+    border-radius: 10px;
+    /* background-color: rgb(160, 160, 160); */
+    background-color: rgb(19, 24, 47);
+    border: 2px solid rgb(160, 160, 160);
+}
+
+form > input:hover{
+    border: 2px solid aqua;
+}
+
+form > textarea{
+    height: 130px;
+    width: 500px;
+    padding: 20px;
+    font-family: Roboto;
+    font-size: 16px;
+    border-radius: 10px;
+    background-color:  rgb(19, 24, 47);
+    border: 2px solid rgb(160, 160, 160);
+}
+
+form > button{
+    font-size: 18px;
+    color: white;
+    width: 500px;
+    padding: 10px 0 10px 0;
+    border-radius: 30px;
+    margin-top: 30px;
+    background-color: rgb(255, 126, 94);
+    box-shadow: 0 0 50px 5px rgb(63, 37, 56); 
+    border: none;
+}
+
+form > button:hover{
+    box-shadow: 0 0 50px 10px rgb(63, 37, 56); 
+    position: relative;
+    top: -1px;
+}
+
+/* ================================================== */
+
+.last-sec  > .connect > .contact{
+    /* border: 2px solid rgb(47, 51, 71); */
+    height: 700px;
+    width: 600px;
+    padding: 50px;
+    /* background-color: rgb(11, 16, 40); */
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+}
+
+.contact > h2{
+    color: white;
+    font-size: 28px;
+    margin-bottom: 50px;
+}
+
+.contact > .box{
+    border: 1px solid rgb(160, 160, 160);
+    border-radius: 10px;
+    display: flex;
+    height: 100px;
+    align-items: center;
+    /* justify-content: space-evenly; */
+    padding: 20px;
+    background-color: rgb(11, 16, 40);
+}
+
+.contact > .box:hover{
+    border: 1px solid #00EDDD;
+    position: relative;
+    left: 2px;
+}
+
+
+.contact > .box > span >svg{
+    height: 40px;
+    color: white;
+}
+
+.contact > .box > span{
+    height: 60px;
+    background-color: #00EDDD;
+    border-radius: 10px;
+    padding: 10px;
+    margin-right: 10px;
+}
+
+.contact > .box > .contact-box{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+
+.contact > .box > .contact-box > h5{
+    color: white;
+    font-size: 16px;
+}
+.contact > .box > .contact-box > p{
+    color: rgb(160, 160, 160);
+
+}
+
+/* ====================================================================== */
+
+
+footer{
+    height: 100px;
+    background-color: rgb(30, 33, 56);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: rgb(160, 160, 160);
+}
